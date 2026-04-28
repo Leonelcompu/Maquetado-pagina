@@ -1,0 +1,82 @@
+/* Importar la fuente local - Asegúrate de que el archivo esté en la carpeta */
+@font-face {
+    font-family: 'the_blue_wave';
+    src: url('the_blue_wave.ttf'); /* Cambia el nombre si tu archivo es .otf */
+}
+
+body {
+    background-color: #fff9eb; /* El color crema de tu imagen */
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-family: Arial, sans-serif; /* Fuente por defecto para el cuerpo */
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+}
+
+/* Título con fuente personalizada */
+.titulo {
+    font-family: 'the_blue_wave', cursive;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* Caja de Imagen con borde rojo grueso */
+.caja-imagen {
+    border: 15px solid red;
+    background-color: white;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.caja-imagen img {
+    width: 48%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Caja de Info del paco, con borde rojo */
+.caja-info {
+    border: 15px solid red;
+    padding: 20px;
+    width: 90%;
+    margin-bottom: 20px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Sección de botones inferiores */
+.acciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin-top: 10px;
+}
+
+.btn-compra {
+    border: 5px solid black;
+    outline: 8px solid red; /* Simula el doble borde de tu dibujo */
+    background-color: white;
+    padding: 10px 20px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.precio {
+    border: 5px solid black;
+    outline: 5px solid red;
+    background-color: white;
+    padding: 10px 20px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
